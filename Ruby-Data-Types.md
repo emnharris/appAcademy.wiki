@@ -187,6 +187,17 @@ Now look at what happens when we do this with a symbol:
 
 The `object_id` is a unique id that Ruby uses internally in order to keep track of all the objects in program.
 
+Because symbols are ideal for hash keywords, there is a quick and easy notation for setting up hashes, minus the hash rocket:
+
+```ruby
+patient = {
+   first: Emily,
+   last: Harris,
+   age: 27,
+   insured: true
+}
+```
+
 # Arrays
 Arrays are objects that contain other objects; they can contain lots of things: numbers, strings, Booleans, symbols, even other arrays.
 

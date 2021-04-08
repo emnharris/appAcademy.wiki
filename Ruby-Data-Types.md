@@ -287,7 +287,7 @@ Here is an example of declaring a hash. Note the curly braces and the "hash rock
 french = { "one" => "un", "two" => "deux", "three" => "trois" }
 ```
 
-Here is a newer syntax for declaring hashes that is commonly seen:
+Here is a newer syntax for declaring hashes with symbol keywords that is commonly seen:
 
 ```ruby
 french = { one: "un", two: "deux", three: "trois" }
@@ -302,6 +302,45 @@ puts french["two"]
 ```
 deux
 ```
+
+If you have a method that accepts a hash as an argument, you can omit the braces when passing in the hash:
+
+```ruby
+def method(hash)
+    p hash  # {"location"=>"SF", "color"=>"red", "size"=>100}
+end
+
+method({"location"=>"SF", "color"=>"red", "size"=>100})
+
+#This also works:
+method("location"=>"SF", "color"=>"red", "size"=>100)
+```
+This can really clean things up when you have other arguments before the hash:
+
+```ruby
+def modify_string(str, options)
+    str.upcase! if options["upper"]
+    p str * options["repeats"]
+end
+
+# less readable
+modify_string("bye", {"upper"=>true, "repeats"=>3}) # => "BYEBYEBYE"
+
+# more readable
+modify_string("bye", "upper"=>true, "repeats"=>3)   # => "BYEBYEBYE"
+```
+Combining this with the default arguments we covered in the previous section can make our code even more flexible:
+
+```ruby
+def modify_string(str, options={"upper"=>false, "repeats"=>1})
+    str.upcase! if options["upper"]
+    p str * options["repeats"]
+end
+
+modify_string("bye")   # => "bye"
+modify_string("bye", "upper"=>true, "repeats"=>3)   # => "BYEBYEBYE"
+```
+
 ## Some useful methods for hashes:
 `{ hash1 }.merge({ hash2 })`   | merge two hashes together
 

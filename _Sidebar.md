@@ -1,5 +1,5 @@
 ## Ruby
 
-Data Types
+[Data Types](https://github.com/emnharris/appAcademy/wiki/Ruby-Data-Types)
 
-Variables
+[Variables](https://github.com/emnharris/appAcademy/wiki/Variables)

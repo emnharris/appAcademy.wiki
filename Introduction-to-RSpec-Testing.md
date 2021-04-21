@@ -3,7 +3,7 @@ Manual testing can be tedious, repetitive, and — worst of all — vulnerable t
 
 When using automated testing, developers code **test suites**, or collection of test cases that are intended to show that a program demonstrates some specified set of behaviors. There are many libraries dedicated to doing this; the most popular one for Ruby is [RSpec](https://rspec.info/). Though it takes more time upfront to write and update code for test suite, the advantage is that we can instantly and easily test that code at any time from then on, in a way that will be simpler and more robust than doing it manually.
 
-Testing is a huge topic that we'll learn more about later on. However, the core concept is simple: tests set up expectation of behavior and then check that code meets that expectation.
+Testing is a huge topic that we'll learn more about later on. However, the core concept is simple: tests set up expectations of behavior and then check that the code meets expectations.
 
 For now, our goal is to be able to interpret tests and understand the basics of RSpec, not necessarily write tests in RSpec.
 

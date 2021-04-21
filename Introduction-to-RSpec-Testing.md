@@ -52,3 +52,20 @@ Here are some core RSpec terms you'll see in every spec file:
 * `describe`: names the method being tested
 * `it`: expresses the expected behavior of the method being tested
 * `expect`: shows how that behavior is tested
+
+## How to Run RSpec
+Install RSpec using the terminal:
+
+`gem install rspec`
+
+Make sure your file setup is correct and open the project location in VS Code.
+
+   * ❗ Remember to use the WSL path, or the computer won't be able to use Ruby and your terminal commands will fail.
+
+   * It should look something like this:
+
+![Folder hierarchy VS Code](https://github.com/emnharris/appAcademy/blob/master/wiki/screenshots/RSpec-anatomy.PNG)
+
+While still in the project file location, use the command `bundle install` to install the gems in `\Gemfile`.
+
+Once everything is installed, you can run RSpec with the commmand `bundle exec rspec`.

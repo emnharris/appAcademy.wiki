@@ -3,7 +3,7 @@ Test-driven development is a strategy for developing programs that turns the pro
 
 Below is a high-level overview of a basic TDD workflow to create a method. Once all four steps have been completed, we have completed one iteration of TDD. One iteration of the TDD cycle will work to add one "feature" to our method. We will keep making iterations until our method has complete coverage of all scenarios we can give it.
 
-### When Should We Use TDD?
+## When Should We Use TDD?
 TDD is a popular development strategy to employ in the professional world. The methodical process of adding one feature and one test at a time is painstaking and tedious at times. If you are chomping at the bit to complete a method (such as when you are facing a deadline), you will probably diverge from the TDD process and not follow it as strictly. However, you should follow it as best you can to be thorough.
 
 You don't have to employ a true TDD workflow at this point in your programming careers; however, you should at least have it in mind. The big picture to take away from this lesson is that you should think about how a method should behave before writing it. If you are designing a method, you should think of example method calls for yourself. If you understand how the method should behave, then you will have a clear goal in mind, and the code you write should bring you closer to this goal.

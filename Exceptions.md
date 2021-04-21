@@ -92,8 +92,14 @@ def format_name(first, last)
   first.capitalize + " " + last.capitalize
 end
 
-format_name("grace", "hopper") # => "Grace Hopper"
-format_name(42, true)          # => RuntimeError: arguments must be strings
+first_name = 42
+last_name = true
+begin
+  puts format_name(first_name, last_name)
+rescue
+  # do stuff to rescue the "arguments must be strings" exception...
+  puts "there was an exception :("
+end
 ```
 In the code above, `raise` is how we can make exceptions manually. You'll commonly hear the phrase "raise an error" or "raise an exception" to refer to this.
 

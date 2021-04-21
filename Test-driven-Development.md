@@ -1,5 +1,3 @@
-# Test-driven Development (TDD)
-
 Test-driven development is a strategy for developing programs that turns the program requirements into test cases. The point of TDD is to write code methodically and test thoroughly.
 
 Below is a high-level overview of a basic TDD workflow to create a method. Once all four steps have been completed, we have completed one iteration of TDD. One iteration of the TDD cycle will work to add one "feature" to our method. We will keep making iterations until our method has complete coverage of all scenarios we can give it.
